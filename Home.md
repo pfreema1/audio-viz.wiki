@@ -1,13 +1,13 @@
 **Viz**
-create()
-show()
-hide()
-destroy()
-animations[]
-triggerAnim(animIndex)
-isCreated
-isShow
+* create()
+* show()
+* hide()
+* destroy()
+* animations[]
+* triggerAnim(animIndex)
+* isCreated
+* isShow
 
 **Controller**
-vizs[]
-triggerAnim(vizIndex, animIndex)
+* vizs[]
+* triggerAnim(vizIndex, animIndex)
