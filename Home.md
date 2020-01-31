@@ -7,6 +7,7 @@
 * triggerAnim(animIndex)
 * isCreated
 * isShow
+* opacity
 
 **Controller**
 * vizs[]
