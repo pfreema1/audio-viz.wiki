@@ -13,3 +13,4 @@
 * vizs[]
 * triggerAnim(vizIndex, animIndex)
 * maxVizs
+
